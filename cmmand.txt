@@ -1,0 +1,35 @@
+## **Networking Commands**
+
+| Sr. No. | Networking Command   | Command to Execute in CMD | Purpose                                        |
+| ------- | -------------------- | ------------------------- | ---------------------------------------------- |
+| 1       | ping                 | `ping google.com`         | Checks network connectivity.                   |
+| 2       | pathping             | `pathping google.com`     | Checks network path and packet loss.           |
+| 3       | ipconfig / ifconfig  | `ipconfig /all`           | Displays IP address and network configuration. |
+| 4       | arp                  | `arp -a`                  | Displays IP and MAC address mapping.           |
+| 5       | netstat              | `netstat -an`             | Displays active network connections and ports. |
+| 6       | nbtstat              | `nbtstat -n`              | Displays local NetBIOS name information.       |
+| 7       | nslookup             | `nslookup google.com`     | Finds the IP address of a domain name.         |
+| 8       | route                | `route print`             | Displays the routing table.                    |
+| 9       | traceroute / tracert | `tracert google.com`      | Traces the path from source to destination.    |
+| 10      | nmap                 | `nmap 127.0.0.1`          | Identifies open ports and network services.    |
+
+
+
+
+
+
+
+nmap 
+
+winget install --id Insecure.Nmap -e
+
+
+Do you agree to all the source agreements? असे विचारले, तर Y टाकून Enter press
+
+
+nmap --version
+
+
+nmap 127.0.0.1
+
+
